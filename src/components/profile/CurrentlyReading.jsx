@@ -1,4 +1,4 @@
-import BookCard from "./BookCard";
+import BookCard from "../books/BookCard";
 
 function CurrentlyReading ({book,currentPage}){
     return(
