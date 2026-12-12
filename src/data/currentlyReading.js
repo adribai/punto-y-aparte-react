@@ -1,12 +1,16 @@
+import Book from "../models/Book";
 import victoriaCover from "../assets/images/victoria.jpg";
 
 const currentlyReading = {
-    book: {
-        id: "victoria",
-        title: "Victoria",
-        author: "Paloma Sánchez-Garnica",
-        coverUrl: victoriaCover
-    },
+    book: new Book(
+        "victoria",
+        "Victoria",
+        ["Paloma Sánchez-Garnica"],
+        null,
+        null,
+        null,
+        victoriaCover
+    ),
     currentPage: 412
 };
 
