@@ -1,4 +1,4 @@
-import BookList from "./BookList"
+import BookList from "../books/BookList"
 
 function SearchResults({exactResults= [], matchingResults= []}){
     return(
