@@ -1,9 +1,10 @@
+import styles from "./Opinions.module.css";
 import OpinionCard from "./OpinionCard";
 
 function Opinions({opinions=[]}){
     return(
-        <aside  className="notesbar">
-            <h2 id="opinions">Opiniones</h2>
+        <aside className={styles.opinions}>
+            <h2 className={styles.title}>Opiniones</h2>
 
              {opinions.length > 0 ?
 

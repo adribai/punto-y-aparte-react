@@ -1,0 +1,15 @@
+.opinions {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.title {
+    color: var(--secondaryColor);
+}
+
+@media (min-width: 768px) {
+    .opinions {
+        align-self: start;
+    }
+}
