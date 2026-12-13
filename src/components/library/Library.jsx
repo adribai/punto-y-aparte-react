@@ -1,3 +1,4 @@
+import styles from "./Library.module.css";
 import { useState } from "react";
 import BookList from "../books/BookList";
 import SortSelector from "./SortSelector"
@@ -27,10 +28,10 @@ function Library({books=[], removeBook}){
 
 
     return(
-        <section className="section myLibrary">
-            <div className="myLibrary__header">
+        <section>
+            <div className={styles.header}>
                 <h2>Mi biblioteca
-                    <span className="myLibrary__count">{books.length}</span>
+                    <span className={styles.count}>{books.length}</span>
                 </h2>
                 <SortSelector sortType={sortType} onSortChange={setSortType} />
             </div>
