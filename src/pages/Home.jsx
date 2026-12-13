@@ -3,11 +3,11 @@ import BookSearch from "../components/search/BookSearch";
 import Opinions from "../components/opinions/Opinions";
 import opinions from "../data/opinions";
 
-function Home(){
+function Home({addBook,isBookAdded}){
     return(
         <main>
             <Hero/>
-            <BookSearch/>
+            <BookSearch addBook={addBook} isBookAdded={isBookAdded}/>
             <Opinions opinions={opinions}/>
         </main>
     )
