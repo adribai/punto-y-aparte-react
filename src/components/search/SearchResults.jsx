@@ -1,13 +1,13 @@
 import BookList from "../books/BookList"
 
-function SearchResults({exactResults= [], matchingResults= []}){
+function SearchResults({exactResults= [], matchingResults= [], addBook, isBookAdded}){
     return(
         <section className="searchResults">
             {exactResults.length > 0 &&
                 (
                     <>
                     <h3>Resultados exactos</h3>
-                    <BookList books={exactResults} buttonText="Añadir"/>
+                    <BookList books={exactResults} buttonText="Añadir" onBookAction={addBook} isBookDisabled={isBookAdded}/>
                     </>
                 ) 
             }
@@ -16,12 +16,12 @@ function SearchResults({exactResults= [], matchingResults= []}){
                 (
                     <>
                     <h3>Resultados coincidentes</h3>
-                    <BookList books={matchingResults} buttonText="Añadir"/>
+                    <BookList books={matchingResults} buttonText="Añadir" onBookAction={addBook} isBookDisabled={isBookAdded}/>
                     </>
                 ) 
             }
 
-            {exactResults.length === 0 && matchingResults.length === 0 && (<p>No se han encontrado libros</p>)}
+          
         </section>
     )
 }

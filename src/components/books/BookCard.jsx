@@ -1,4 +1,4 @@
-function BookCard({book, buttonText, disabled=false, currentPage}){
+function BookCard({book, buttonText, disabled=false, currentPage, onClick}){
     return(
         <article className="book">
             <img className="book__cover" src={book.getCoverUrl()} alt={book.title}/>
@@ -15,7 +15,7 @@ function BookCard({book, buttonText, disabled=false, currentPage}){
                 )}
                 
                 {buttonText && (
-                <button className="button book__button" type="button" disabled={disabled}>{buttonText}</button>
+                <button className="button book__button" type="button" disabled={disabled} onClick={onClick}>{buttonText}</button>
                 )}
 
             </div>
