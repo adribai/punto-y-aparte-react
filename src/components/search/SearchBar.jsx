@@ -1,12 +1,14 @@
 import { useState } from "react";
 
-function SearchBar({onSearch}){
+function SearchBar({onSearch, isLoading=false}){
 
     const [searchText, setSearchText] = useState("");
     const [searchType, setSearchType] = useState("title");
 
     function handleSubmit(event){
         event.preventDefault();
+
+        if(isLoading) return;
 
         onSearch(searchText,searchType);
     }
@@ -35,7 +37,7 @@ function SearchBar({onSearch}){
                     <option value="isbn">Por ISBN</option>
                 </select>
 
-                <button type="submit" className="button">Buscar</button>
+                <button type="submit" className="button" disabled={isLoading}>{isLoading ? "Buscando..." : "Buscar"}</button>
             </div>
         </form>
 
