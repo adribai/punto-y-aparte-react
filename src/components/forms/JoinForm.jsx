@@ -1,6 +1,8 @@
+import styles from "./JoinForm.module.css";
+
 function JoinForm() {
     return (
-        <form className="joinForm">
+        <form className={styles.form}>
             <h2>Únete al foro</h2>
             <p>Rellena el formulario para crear tu cuenta y colaborar con nosotros.</p>
 
@@ -24,12 +26,12 @@ function JoinForm() {
 
             <p>¿Cómo quieres participar?</p>
 
-            <div className="rolOption">
+            <div className={styles.roleOption}>
                 <input type="radio" id="lector" name="rol" value="lector" defaultChecked />
                 <label htmlFor="lector">Lector</label>
             </div>
 
-            <div className="rolOption">
+            <div className={styles.roleOption}>
                 <input type="radio" id="resenas" name="rol" value="resenas" />
                 <label htmlFor="resenas">Escribir reseñas</label>
             </div>
@@ -37,12 +39,12 @@ function JoinForm() {
             <label htmlFor="mensaje">Cuéntanos algo de ti</label>
             <textarea id="mensaje" name="mensaje" rows={4}></textarea>
 
-            <div className="rolOption">
+            <div className={styles.roleOption}>
                 <input type="checkbox" id="normas" name="normas" required />
                 <label htmlFor="normas">Acepto las normas del foro</label>
             </div>
 
-            <button type="submit" className="boton">Enviar</button>
+            <button type="submit" className="button">Enviar</button>
         </form>
     )
 }
