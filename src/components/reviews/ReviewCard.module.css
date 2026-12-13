@@ -1,0 +1,7 @@
+.review {
+    composes: opinion from "../opinions/OpinionCard.module.css";
+}
+
+.title {
+    composes: user from "../opinions/OpinionCard.module.css";
+}
