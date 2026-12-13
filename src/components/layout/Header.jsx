@@ -1,9 +1,10 @@
+import styles from "./Header.module.css";
 import Navbar from "./Navbar";
 
 function Header(){
     return(
-        <header>
-             <h1 className="logo">Punto y Aparte</h1>
+        <header className={styles.header}>
+             <h1 className={styles.logo}>Punto y Aparte</h1>
              <Navbar />
         </header>
 

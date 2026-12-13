@@ -1,0 +1,28 @@
+.header {
+    position: sticky;
+    top: 0;
+    background-color: white;
+    padding: 15px;
+    text-align: center;
+    border-bottom: 3px solid var(--secondaryColor);
+    z-index: 10;
+}
+
+.logo {
+    color: var(--secondaryColor);
+    margin-bottom: 10px;
+}
+
+/* Tablet y ordenador */
+
+@media (min-width: 768px) {
+    .header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .logo {
+        margin-bottom: 0;
+    }
+}
