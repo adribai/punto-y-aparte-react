@@ -1,0 +1,9 @@
+.results {
+    display: grid;
+    gap: 20px;
+}
+
+.title {
+    margin-bottom: 10px;
+    color: var(--secondaryColor);
+}
