@@ -1,0 +1,22 @@
+.list {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    list-style: none;
+}
+
+.navbar a {
+    color: var(--textColor);
+    text-decoration: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+.navbar a:hover {
+    background-color: var(--mainColor);
+}
+
+.navbar .activePage {
+    background-color: var(--secondaryColor);
+    color: white;
+}

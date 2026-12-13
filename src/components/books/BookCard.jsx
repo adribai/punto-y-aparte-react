@@ -1,13 +1,15 @@
+import styles from "./BookCard.module.css";
+
 function BookCard({book, buttonText, disabled=false, currentPage, onClick}){
     return(
-        <article className="book">
-            <img className="book__cover" src={book.getCoverUrl()} alt={book.title}/>
-            <div className="book__info">
+        <article className={styles.book}>
+            <img cclassName={styles.cover} src={book.getCoverUrl()} alt={book.title}/>
+            <div className={styles.info}>
                 <h3>{book.title}</h3>
-                <p className="author">{book.getAuthors()}</p>
+                <p className={styles.author}>{book.getAuthors()}</p>
 
                 {book.year != null && (
-                    <p className="year">{book.year}</p>
+                    <p className={styles.year}>{book.year}</p>
                 )}
 
                 {currentPage != null && (
@@ -15,7 +17,7 @@ function BookCard({book, buttonText, disabled=false, currentPage, onClick}){
                 )}
                 
                 {buttonText && (
-                <button className="button book__button" type="button" disabled={disabled} onClick={onClick}>{buttonText}</button>
+                <button 	className={`button ${styles.button}`} type="button" disabled={disabled} onClick={onClick}>{buttonText}</button>
                 )}
 
             </div>

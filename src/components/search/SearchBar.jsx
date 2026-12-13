@@ -1,3 +1,4 @@
+import styles from "./SearchBar.module.css";
 import { useState } from "react";
 
 function SearchBar({onSearch, isLoading=false}){
@@ -15,9 +16,9 @@ function SearchBar({onSearch, isLoading=false}){
 
 
     return(
-        <form id="searchForm" className="searchForm" onSubmit={handleSubmit}>
+        <form id="searchForm" className={styles.form} onSubmit={handleSubmit}>
             <label htmlFor="searchInput">Título, autor o ISBN</label>
-            <div className="searchForm__row">
+            <div className={styles.row}>
                 <input 
                     value={searchText} 
                     onChange={event => setSearchText(event.target.value)} 

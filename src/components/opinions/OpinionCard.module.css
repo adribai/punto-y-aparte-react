@@ -1,0 +1,10 @@
+.opinion {
+    background-color: var(--mainColor);
+    border-left: 4px solid var(--secondaryColor);
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.user {
+    font-weight: bold;
+}

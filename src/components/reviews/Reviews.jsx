@@ -2,7 +2,7 @@ import ReviewCard from "./ReviewCard";
 
 function Reviews({reviews= []}) {
     return (
-        <section className="section opinions">
+        <section>
             <h2>Mis reseñas</h2>
 
             {reviews.length > 0 ?

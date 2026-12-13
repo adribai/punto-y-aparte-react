@@ -1,0 +1,13 @@
+.hero {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+@media (min-width: 768px) {
+    .hero {
+        grid-column: span 2;
+    }
+}
