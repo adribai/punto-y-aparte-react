@@ -10,7 +10,7 @@ import styles from "./Profile.module.css";
 
 function Profile({books,removeBook}){
     return(
-        <main className={styles.page}>
+        <main className={styles.page}f>
             <UserProfile user={user}/>
             <CurrentlyReading book={currentlyReading.book} currentPage={currentlyReading.currentPage}/>
             <Reviews reviews={reviews}/>
