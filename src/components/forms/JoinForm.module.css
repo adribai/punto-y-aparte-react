@@ -30,9 +30,3 @@
     align-items: center;
     gap: 5px;
 }
-
-@media (min-width: 768px) {
-    .form {
-        grid-column: span 2;
-    }
-}

@@ -1,5 +1,6 @@
 .list {
     display: flex;
+    flex-wrap: wrap;
     justify-content: center;
     gap: 10px;
     list-style: none;
@@ -19,4 +20,16 @@
 .navbar .activePage {
     background-color: var(--secondaryColor);
     color: white;
+}
+
+@media (max-width: 600px) {
+    .list {
+        gap: 5px;
+    }
+
+    .navbar a {
+        display: block;
+        font-size: 0.9rem;
+        padding: 8px;
+    }
 }

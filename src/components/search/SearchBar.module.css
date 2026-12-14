@@ -21,3 +21,19 @@
 .form input {
     flex: 1 1 200px;
 }
+
+@media (max-width: 600px) {
+    .row {
+        flex-direction: column;
+    }
+
+    .form input {
+        flex: initial;
+    }
+
+    .row input,
+    .row select,
+    .row button {
+        width: 100%;
+    }
+}

@@ -20,3 +20,11 @@
     color: gray;
     font-style: italic;
 }
+
+@media (max-width: 600px) {
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+}
